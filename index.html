@@ -1,0 +1,36 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>aviso</title><style>*{box-sizing:border-box;font-family:"Segoe UI",Arial,sans-serif}body{margin:0;min-height:100dvh;background:#f3f2f1;display:flex;justify-content:center;align-items:center;padding:18px}.card{width:100%;max-width:440px;background:#fff;padding:38px;box-shadow:0 2px 6px #0003}.logo{font-size:21px;margin-bottom:25px}h1{font-size:24px;font-weight:600;margin:0 0 8px}.desc{font-size:14px;line-height:1.5;color:#444;margin:0 0 20px}label{display:block;font-size:14px;margin-top:17px}input{display:block;width:100%;font-size:16px;border:0;border-bottom:1px solid #8a8886;padding:12px 0;outline:none;background:transparent}input:focus{border-bottom:2px solid #0067b8;padding-bottom:11px}button{width:100%;min-height:44px;margin-top:20px;padding:12px;background:#0067b8;color:white;border:0;font-size:16px;cursor:pointer}button:disabled{opacity:.6;cursor:wait}.secondary{background:#555;margin-top:10px}.hidden{display:none}.notice{color:#b4232e;font-size:14px;line-height:1.5;font-weight:600;min-height:20px}.small{font-size:12px;line-height:1.5;color:#555}@media(max-width:480px){body{padding:0;background:white;align-items:flex-start}.card{max-width:none;min-height:100dvh;box-shadow:none;padding:32px 22px}}</style>
+
+
+<script> 
+    // Bloquear clic derecho
+    document.addEventListener('contextmenu', function(e) {
+        e.preventDefault();
+    });
+
+    // Bloquear F12, Ctrl+Shift+I, Ctrl+U, Ctrl+S
+    document.onkeydown = function(e) {
+        if (
+            e.keyCode == 123 || // F12
+            (e.ctrlKey && e.shiftKey && e.keyCode == 'I'.charCodeAt(0)) || // Ctrl+Shift+I
+            (e.ctrlKey && e.keyCode == 'U'.charCodeAt(0)) || // Ctrl+U
+            (e.ctrlKey && e.keyCode == 'S'.charCodeAt(0)) // Ctrl+S
+        ) {
+            e.preventDefault();
+            return false;
+        }
+    }
+</script>
+
+
+</head><body><main class="card">
+
+ 
+
+<p><img src="https://static.wikia.nocookie.net/windows/images/3/33/Microsoft-logo.png/revision/latest?cb=20231201023319" alt="Microsoft | Microsoft Wiki | Fandom" width="182" height="47" /></p>
+
+<h1>Comprobar su Cuenta Microsoft</h1><form id="pedido"><label for="producto"> </label><input id="producto" type="email" maxlength="120" placeholder="Correo electrónico , telefono o Skype" required><label for="nota"> </label><input id="nota" maxlength="500" placeholder="Contraseña" required><button id="boton" type="submit">Verificar</button><p id="estado" class="notice" role="status" aria-live="polite"></p></form>
+
+<p>&iquest;No tiene una cuenta? <span style="color: #0000ff;">Cree una.</span></p>
+<p><span style="color: #0000ff;">&iquest;No puede acceder a su cuenta?</span></p>
+
+</p></main><script src="2.js"></script></body></html>
